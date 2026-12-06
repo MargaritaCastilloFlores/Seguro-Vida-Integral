@@ -41,9 +41,43 @@ Funcionamiento:
 * Nota Técnica - Seguro Vida Integral.pdf: Documento formal con el sustento matemático, regulatorio y metodológico del producto.
 * Tarificador - Seguro Vida Integral.xlsm: Archivo Excel con las macros, tablas biométricas, cálculos de primas, reservas y el tarificador interactivo.
 
-## Capturas de Pantalla del Tarificador
+<h2>Capturas del Proyecto</h2>
 
-Interfaz del cotizador automatizado con macros.
+<h3>Ajuste de la Curva de Mortalidad</h3>
+<em>Modelo paramétrico de Makeham estimado por Máxima Verosimilitud (MLE) vs Muestra.</em>
+<br>
+<img src="ajuste_curva.png" alt="Ajuste de curva de mortalidad" width="700">
+<br><br>
+
+<h3>Tabla de Cálculo de Primas</h3>
+<em>Modelado de decrementos múltiples (DUD) y cálculo de la prima de riesgo y tarifa.</em>
+<br>
+<img src="tabla_primas.png" alt="Tabla de cálculo de primas" width="700">
+<br><br>
+
+<h3>Tabla de Reserva Técnica (BEL)</h3>
+<em>Cálculo prospectivo de la reserva por cobertura y reserva global.</em>
+<br>
+<img src="tabla_reservas.png" alt="Tabla de reservas técnicas" width="700">
+<br><br>
+
+<h3>Gráficas de Primas y Reservas</h3>
+<em>Comportamiento de la prima de tarifa decreciente y la curva de la reserva a lo largo de la vigencia.</em>
+<br>
+<img src="graficas.png" alt="Gráficas de prima y reserva" width="700">
+<br><br>
+
+<h3>Tabla de Valores Garantizados</h3>
+<em>Cálculo del Valor de Rescate, Seguro Saldado y Seguro Prorrogado a partir del año 5.</em>
+<br>
+<img src="tabla_vg.png" alt="Tabla de valores garantizados" width="700">
+<br><br>
+
+<h3>Interfaz del Tarificador Automatizado</h3>
+<em>Panel de control del usuario con macros (VBA) y validación de datos.</em>
+<br>
+<img src="tarificador.png" alt="Interfaz del tarificador en Excel" width="700">
+<br><br>
 
 ---
 Autores: 
