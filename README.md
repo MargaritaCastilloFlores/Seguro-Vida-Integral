@@ -11,10 +11,10 @@ El proyecto abarca desde el ajuste estadístico de curvas biométricas hasta la 
 Dentro del equipo de 5 integrantes, mis responsabilidades principales se centraron en:
 * Cálculo y modelado de la Reserva Técnica (BEL): Implementación del enfoque prospectivo de flujos netos descontados utilizando la curva de tasas libres de riesgo y tablas de la CNSF.
 * Cálculo de Valores Garantizados: Modelado del Valor de Rescate, Seguro Saldado y Seguro Prorrogado.
-* Desarrollo del Tarificador (Software de Cálculo): Diseño y programación del archivo interactivo en Excel utilizando macros (VBA) para automatizar la interacción entre las hojas de primas, reservas y el panel de control del usuario.
+* Desarrollo del Tarificador: Diseño de una interfaz con validación de datos y una macro que automatiza el cálculo y consulta de la prima de tarifa, la reserva técnica y los valores garantizados según el año de valuación seleccionado.
 
 ## Tecnologías y Herramientas 
-* Excel Avanzado: Modelado financiero y actuarial, uso de funciones matriciales (SUMAPRODUCTO, BUSCARV, INDICE).
+* Excel Avanzado: Modelado financiero y actuarial, funciones lógicas y de manejo de errores (SI, SI.ERROR), validación de datos, funciones matriciales (SUMAPRODUCTO) y funciones de búsqueda y referencia (BUSCARV, INDICE).
 * VBA (Visual Basic for Applications): Creación de macros para automatizar el cálculo de reservas y el tarificador final.
 * Python: Ajuste estadístico de curvas de mortalidad mediante Máxima Verosimilitud (MLE).
 
