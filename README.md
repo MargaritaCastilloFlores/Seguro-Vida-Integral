@@ -7,7 +7,7 @@ El producto, denominado "Seguro Vida Integral", está dirigido a adultos de entr
 
 El proyecto abarca desde el ajuste estadístico de curvas biométricas hasta la implementación de un tarificador funcional en Excel con macros (VBA).
 
-## Mi Contribución Principal (Rol en el Proyecto)
+## Mi Contribución al Proyecto
 Dentro del equipo de 5 integrantes, mis responsabilidades principales se centraron en:
 * Cálculo y modelado de la Reserva Técnica (BEL): Implementación del enfoque prospectivo de flujos netos descontados utilizando la curva de tasas libres de riesgo y tablas de la CNSF.
 * Cálculo de Valores Garantizados: Modelado del Valor de Rescate, Seguro Saldado y Seguro Prorrogado.
@@ -26,7 +26,7 @@ Dentro del equipo de 5 integrantes, mis responsabilidades principales se centrar
 5. Valores Garantizados: Cálculo de Valor de Rescate, Seguro Saldado y Seguro Prorrogado.
 
 ## El Tarificador (Software de Cálculo)
-El archivo principal (Proyecto_Equipo6_Tarificador.xlsm) incluye una interfaz amigable que permite a cualquier usuario cotizar el seguro sin necesidad de conocer las fórmulas actuariales subyacentes.
+El archivo principal (Tarificador.xlsm) incluye una interfaz amigable que permite a cualquier usuario cotizar el seguro sin necesidad de conocer las fórmulas actuariales subyacentes.
 
 Funcionamiento:
 * El usuario ingresa la Edad (40-50 años), la Suma Asegurada ($100,000 - $5,000,000 MXN) y el Tiempo de Valuación t (1-20 años).
@@ -40,7 +40,6 @@ Funcionamiento:
 ## Estructura del Repositorio
 * Nota_Tecnica.pdf: Documento formal con el sustento matemático, regulatorio y metodológico del producto.
 * Tarificador.xlsm: Archivo Excel con las macros, tablas biométricas, cálculos de primas, reservas y el tarificador interactivo.
-* Ajuste_Biometrico_Eq6.ipynb: Cuaderno de Python con el código para el ajuste de la curva de mortalidad.
 
 ## Capturas de Pantalla del Tarificador
 
