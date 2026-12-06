@@ -14,7 +14,7 @@ Dentro del equipo de 5 integrantes, mis responsabilidades principales se centrar
 * Desarrollo del Tarificador: Diseño de una interfaz con validación de datos y una macro que automatiza el cálculo y consulta de la prima de tarifa, la reserva técnica y los valores garantizados según el año de valuación seleccionado.
 
 ## Tecnologías y Herramientas 
-* Excel Avanzado: Modelado financiero y actuarial, funciones lógicas y de manejo de errores (SI, SI.ERROR), validación de datos, funciones matriciales (SUMAPRODUCTO) y funciones de búsqueda y referencia (BUSCARV, INDICE).
+* Excel Intermedio: Modelado financiero y actuarial, funciones lógicas y de manejo de errores (SI, SI.ERROR), validación de datos, funciones matriciales (SUMAPRODUCTO) y funciones de búsqueda y referencia (BUSCARV, INDICE).
 * VBA (Visual Basic for Applications): Creación de macros para automatizar el cálculo de reservas y el tarificador final.
 * Python: Ajuste estadístico de curvas de mortalidad mediante Máxima Verosimilitud (MLE).
 
