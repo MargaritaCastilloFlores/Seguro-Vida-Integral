@@ -38,8 +38,8 @@ Funcionamiento:
     4. Imprimir los resultados en la hoja "Tarificador"
 
 ## Estructura del Repositorio
-* Nota_Tecnica.pdf: Documento formal con el sustento matemático, regulatorio y metodológico del producto.
-* Tarificador.xlsm: Archivo Excel con las macros, tablas biométricas, cálculos de primas, reservas y el tarificador interactivo.
+* Nota Técnica - Seguro Vida Integral.pdf: Documento formal con el sustento matemático, regulatorio y metodológico del producto.
+* Tarificador - Seguro Vida Integral.xlsm: Archivo Excel con las macros, tablas biométricas, cálculos de primas, reservas y el tarificador interactivo.
 
 ## Capturas de Pantalla del Tarificador
 
